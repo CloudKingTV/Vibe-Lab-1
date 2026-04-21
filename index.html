@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Vibe Lab — twice-weekly live vibecoding with @CloudKingTV</title>
+  <meta name="description" content="The Vibe Lab is a live vibecoding show hosted by @CloudKingTV in the @SagaMobileDAO community. Every Tuesday & Friday at 3 PM EST — build alongside, bounce ideas, or just watch." />
+  <meta name="theme-color" content="#F3EFE3" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Vibe Lab — live vibecoding, twice a week" />
+  <meta property="og:description" content="A live room of builders with @CloudKingTV & the @SagaMobileDAO crew. Every Tuesday & Friday · 3 PM EST." />
+  <meta property="og:image" content="assets/og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@CloudKingTV" />
+  <meta name="twitter:site" content="@SagaMobileDAO" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="The Vibe Lab — home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M16 6h8v6l6 15a4 4 0 0 1-3.7 5.5H13.7A4 4 0 0 1 10 27l6-15z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M12.6 22h14.8l1.8 4.5a2.5 2.5 0 0 1-2.3 3.4H13.1a2.5 2.5 0 0 1-2.3-3.4z" fill="#F4C542"/><circle cx="16" cy="26" r="1.2" fill="#1E3A2B"/><circle cx="23" cy="27" r="1" fill="#1E3A2B"/><path d="M14 6h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__word">Vibe Lab</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+          <span class="nav__bars" aria-hidden="true"></span>
+        </button>
+        <ul id="primary-nav" class="nav__list">
+          <li><a href="#the-lab">The Lab</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#episodes">Episodes</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--accent btn--pill site-header__cta" href="https://discord.gg/sagadao" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow">Twice-weekly · live on X &amp; Discord</p>
+        <h1 class="hero__title">
+          Build in public.<br>
+          <em>Vibe</em> while you code.
+        </h1>
+        <p class="hero__sub">
+          A live room of builders with <a href="https://x.com/CloudKingTV" target="_blank" rel="noopener">@CloudKingTV</a> and the <a href="https://x.com/SagaMobileDAO" target="_blank" rel="noopener">@SagaMobileDAO</a> crew. No applications. No gatekeeping. Just vibes and shipping.
+        </p>
+        <div class="hero__ctas">
+          <a class="btn btn--sage btn--pill btn--lg" href="https://x.com/CloudKingTV" target="_blank" rel="noopener">
+            <span class="btn__label">
+              <span class="btn__over">Live on</span>
+              <span class="btn__under">X / Twitter</span>
+            </span>
+          </a>
+          <a class="btn btn--sage btn--pill btn--lg" href="https://discord.gg/sagadao" target="_blank" rel="noopener">
+            <span class="btn__label">
+              <span class="btn__over">In the</span>
+              <span class="btn__under">Saga Discord</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="hero__stage" aria-hidden="false">
+          <img class="hero__prop hero__prop--tl" src="assets/icons/brackets.svg" alt="" style="color:#1E3A2B">
+          <img class="hero__prop hero__prop--tr" src="assets/icons/sparkle.svg" alt="" style="color:#1E3A2B">
+          <img class="hero__prop hero__prop--ml" src="assets/icons/terminal.svg" alt="" style="color:#1E3A2B">
+          <img class="hero__prop hero__prop--mr" src="assets/icons/chat.svg" alt="" style="color:#3A8159">
+          <img class="hero__prop hero__prop--bl" src="assets/icons/keyboard.svg" alt="" style="color:#1E3A2B">
+          <img class="hero__prop hero__prop--br" src="assets/icons/gear.svg" alt="" style="color:#3A8159">
+          <img class="hero__prop hero__prop--bolt" src="assets/icons/bolt.svg" alt="" style="color:#E5682C">
+          <div class="hero__device">
+            <img src="assets/phone.svg" alt="Live vibecoding session on a phone — a terminal running Claude, chat messages from other builders, and a bright yellow smile reaction" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Big dark-green lab card -->
+    <section id="the-lab" class="section section--lab">
+      <div class="container">
+        <article class="lab-card">
+          <div class="lab-card__pitch">
+            <p class="eyebrow eyebrow--on-dark">How The Vibe Lab helps you ship</p>
+            <h2 class="lab-card__title">A live room of builders, twice a week.</h2>
+            <p class="lab-card__body">
+              Thousands of people are vibecoding right now — most stall out because they're missing one thing: other builders. Bring a project, bring a question, or just watch and absorb.
+            </p>
+            <a class="btn btn--sage btn--pill" href="#schedule">See the schedule</a>
+          </div>
+
+          <ul class="feature-rows" role="list">
+            <li class="feature-row">
+              <span class="feature-row__icon" aria-hidden="true">
+                <img src="assets/icons/terminal.svg" alt="">
+              </span>
+              <div>
+                <h3>Live vibecoding sessions</h3>
+                <p>Real builds in real time — wins, bugs, detours, and all.</p>
+              </div>
+            </li>
+            <li class="feature-row">
+              <span class="feature-row__icon" aria-hidden="true">
+                <img src="assets/icons/sparkle.svg" alt="">
+              </span>
+              <div>
+                <h3>Claude &amp; AI tool walkthroughs</h3>
+                <p>Getting set up, prompting well, and automating the boring parts.</p>
+              </div>
+            </li>
+            <li class="feature-row">
+              <span class="feature-row__icon" aria-hidden="true">
+                <img src="assets/icons/users.svg" alt="">
+              </span>
+              <div>
+                <h3>A room full of builders</h3>
+                <p>Accountability, ideas, and momentum you can't get coding alone.</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- What you'll learn -->
+    <section class="section section--learn">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">What you'll learn</p>
+          <h2>Practical, shipped-today skills.</h2>
+        </header>
+        <ul class="cards cards--three" role="list">
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true" data-tone="sage">
+              <img src="assets/icons/sparkle.svg" alt="">
+            </span>
+            <h3>AI fundamentals</h3>
+            <p>Models, context, prompts, and when each one matters — no fluff, no hype.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true" data-tone="ink">
+              <img src="assets/icons/terminal.svg" alt="">
+            </span>
+            <h3>Claude deep-dives</h3>
+            <p>Setups, subagents, hooks, and the moves that turn Claude into a teammate.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true" data-tone="accent">
+              <img src="assets/icons/bolt.svg" alt="">
+            </span>
+            <h3>Ship-it live builds</h3>
+            <p>Start from zero and leave with something real — together, on stream.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Recent episodes -->
+    <section id="episodes" class="section section--episodes">
+      <div class="container">
+        <header class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">On the air</p>
+            <h2>Recent episodes.</h2>
+          </div>
+          <a class="link-arrow" href="https://x.com/CloudKingTV" target="_blank" rel="noopener">
+            All episodes on X
+            <img src="assets/icons/arrow-right.svg" alt="" aria-hidden="true">
+          </a>
+        </header>
+
+        <ul class="cards cards--three" role="list">
+          <li class="episode-card">
+            <div class="episode-card__thumb episode-card__thumb--01" aria-hidden="true">
+              <img src="assets/icons/terminal.svg" alt="">
+              <span class="episode-card__live">LIVE</span>
+            </div>
+            <p class="episode-card__meta"><span class="tag">Setup</span> · Episode 01</p>
+            <h3 class="episode-card__title">Getting set up with Claude &amp; automating your day.</h3>
+            <p class="episode-card__body">The basics: install, wire up your workflow, and ship your first automation before the stream ends.</p>
+            <a class="btn btn--ghost btn--pill" href="https://x.com/CloudKingTV" target="_blank" rel="noopener">Watch on X →</a>
+          </li>
+
+          <li class="episode-card">
+            <div class="episode-card__thumb episode-card__thumb--02" aria-hidden="true">
+              <img src="assets/icons/chat.svg" alt="">
+              <span class="episode-card__badge">Coming up</span>
+            </div>
+            <p class="episode-card__meta"><span class="tag">Prompting</span> · Episode 02</p>
+            <h3 class="episode-card__title">Prompts that actually move code.</h3>
+            <p class="episode-card__body">What to say, what not to say, and the tiny tweaks that turn a vibe into a shipped feature.</p>
+            <a class="btn btn--ghost btn--pill" href="https://discord.gg/sagadao" target="_blank" rel="noopener">Join Discord →</a>
+          </li>
+
+          <li class="episode-card">
+            <div class="episode-card__thumb episode-card__thumb--03" aria-hidden="true">
+              <img src="assets/icons/bolt.svg" alt="">
+              <span class="episode-card__badge">Coming up</span>
+            </div>
+            <p class="episode-card__meta"><span class="tag">Live build</span> · Episode 03</p>
+            <h3 class="episode-card__title">Zero-to-shipped in one session.</h3>
+            <p class="episode-card__body">Pick an idea at the top of the hour, leave with a working app before we sign off.</p>
+            <a class="btn btn--ghost btn--pill" href="https://discord.gg/sagadao" target="_blank" rel="noopener">Join Discord →</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Schedule strip -->
+    <section id="schedule" class="section section--schedule">
+      <div class="container">
+        <div class="schedule-strip">
+          <div class="schedule-strip__text">
+            <p class="eyebrow eyebrow--on-dark">Live schedule</p>
+            <h2 class="schedule-strip__title">Every Tuesday &amp; Friday<br><span>3 PM EST <small>(New York)</small></span></h2>
+            <p class="schedule-strip__countdown" data-countdown>
+              Next stream in <span data-countdown-value>—</span>
+            </p>
+          </div>
+          <div class="schedule-strip__ctas">
+            <a class="btn btn--accent btn--pill btn--lg" href="https://x.com/CloudKingTV" target="_blank" rel="noopener">Watch on X</a>
+            <a class="btn btn--cream btn--pill btn--lg" href="https://discord.gg/sagadao" target="_blank" rel="noopener">Join Discord</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand brand--footer" href="#top" aria-label="The Vibe Lab — back to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M16 6h8v6l6 15a4 4 0 0 1-3.7 5.5H13.7A4 4 0 0 1 10 27l6-15z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M12.6 22h14.8l1.8 4.5a2.5 2.5 0 0 1-2.3 3.4H13.1a2.5 2.5 0 0 1-2.3-3.4z" fill="#F4C542"/><circle cx="16" cy="26" r="1.2" fill="#1E3A2B"/><circle cx="23" cy="27" r="1" fill="#1E3A2B"/><path d="M14 6h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__word">Vibe Lab</span>
+      </a>
+
+      <ul class="socials" role="list">
+        <li><a href="https://x.com/CloudKingTV" target="_blank" rel="noopener">X · @CloudKingTV</a></li>
+        <li><a href="https://x.com/SagaMobileDAO" target="_blank" rel="noopener">X · @SagaMobileDAO</a></li>
+        <li><a href="https://discord.gg/sagadao" target="_blank" rel="noopener">Discord · sagadao</a></li>
+      </ul>
+
+      <p class="site-footer__fine">
+        © <span data-year>2026</span> The Vibe Lab 🧪 · Hosted by @CloudKingTV in the @SagaMobileDAO community.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

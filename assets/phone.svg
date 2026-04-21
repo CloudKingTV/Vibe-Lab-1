@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Live vibecoding session on a phone: a terminal running Claude, chat messages from builders, and a bright yellow smile reaction.">
+  <defs>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F6A49"/>
+      <stop offset="1" stop-color="#1E3A2B"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect x="18" y="18" width="324" height="604" rx="38"/>
+    </clipPath>
+    <filter id="softShadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#12201A" flood-opacity=".28"/>
+    </filter>
+  </defs>
+
+  <!-- Phone body -->
+  <g filter="url(#softShadow)">
+    <rect x="4" y="4" width="352" height="632" rx="48" fill="#0F1A14"/>
+    <rect x="10" y="10" width="340" height="620" rx="44" fill="#1A2A22"/>
+    <rect x="18" y="18" width="324" height="604" rx="38" fill="url(#screenBg)"/>
+  </g>
+
+  <!-- Screen contents clipped to rounded rect -->
+  <g clip-path="url(#screenClip)">
+    <!-- Soft vignette -->
+    <circle cx="80" cy="90" r="160" fill="#3A8159" opacity=".35"/>
+    <circle cx="320" cy="580" r="200" fill="#12201A" opacity=".35"/>
+
+    <!-- Status bar -->
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#F3EFE3">
+      <text x="40" y="48" opacity=".85">3:00</text>
+      <g transform="translate(270 38)" opacity=".85">
+        <rect x="0" y="2" width="3" height="8" rx="1" fill="#F3EFE3"/>
+        <rect x="5" y="0" width="3" height="10" rx="1" fill="#F3EFE3"/>
+        <rect x="10" y="-2" width="3" height="12" rx="1" fill="#F3EFE3"/>
+        <circle cx="24" cy="4" r="4" fill="none" stroke="#F3EFE3" stroke-width="1.2"/>
+        <path d="M21 4a3 3 0 0 1 6 0" fill="none" stroke="#F3EFE3" stroke-width="1.2"/>
+        <rect x="38" y="-2" width="22" height="12" rx="3" fill="none" stroke="#F3EFE3" stroke-width="1.2"/>
+        <rect x="40" y="0" width="16" height="8" rx="1.5" fill="#F4C542"/>
+      </g>
+    </g>
+
+    <!-- Notch -->
+    <rect x="130" y="24" width="100" height="26" rx="13" fill="#0F1A14"/>
+
+    <!-- LIVE pill -->
+    <g transform="translate(40 82)">
+      <rect width="72" height="26" rx="13" fill="#E5682C"/>
+      <circle cx="14" cy="13" r="4" fill="#F3EFE3"/>
+      <text x="26" y="17" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#F3EFE3" letter-spacing="1">LIVE</text>
+    </g>
+    <text x="124" y="100" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#D7E3D8" opacity=".85">Vibe Lab · Ep 01</text>
+
+    <!-- Episode title -->
+    <g font-family="Inter, system-ui, sans-serif" fill="#F3EFE3">
+      <text x="40" y="140" font-size="20" font-weight="700">Setting up Claude</text>
+      <text x="40" y="164" font-size="20" font-weight="700">&amp; automating a day.</text>
+    </g>
+
+    <!-- Terminal card -->
+    <g transform="translate(28 190)">
+      <rect width="304" height="180" rx="18" fill="#0F1A14"/>
+      <g transform="translate(14 14)">
+        <circle cx="0" cy="0" r="4.5" fill="#E5682C"/>
+        <circle cx="14" cy="0" r="4.5" fill="#F4C542"/>
+        <circle cx="28" cy="0" r="4.5" fill="#3A8159"/>
+      </g>
+      <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#D7E3D8">
+        <text x="16" y="52"><tspan fill="#F4C542">$</tspan> claude "plan my tuesday"</text>
+        <text x="16" y="74" fill="#8FB39A">› reading calendar…</text>
+        <text x="16" y="96" fill="#8FB39A">› drafting focus blocks…</text>
+        <text x="16" y="118"><tspan fill="#F4C542">✓</tspan> 3 deep-work slots queued</text>
+        <text x="16" y="140"><tspan fill="#F4C542">$</tspan> <tspan fill="#F3EFE3">ship it</tspan><tspan fill="#F3EFE3" opacity=".5">█</tspan></text>
+      </g>
+    </g>
+
+    <!-- Chat bubbles -->
+    <g transform="translate(28 394)" font-family="Inter, system-ui, sans-serif">
+      <g>
+        <rect width="210" height="40" rx="14" fill="#F3EFE3"/>
+        <circle cx="20" cy="20" r="10" fill="#E5682C"/>
+        <text x="20" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#F3EFE3">AV</text>
+        <text x="40" y="18" font-size="11" font-weight="600" fill="#1E3A2B">ava</text>
+        <text x="40" y="32" font-size="12" fill="#34493E">this is sick 🧪</text>
+      </g>
+      <g transform="translate(64 52)">
+        <rect width="232" height="40" rx="14" fill="#D7E3D8"/>
+        <circle cx="20" cy="20" r="10" fill="#1E3A2B"/>
+        <text x="20" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#F3EFE3">KO</text>
+        <text x="40" y="18" font-size="11" font-weight="600" fill="#1E3A2B">koda.eth</text>
+        <text x="40" y="32" font-size="12" fill="#34493E">wait do that again slower</text>
+      </g>
+      <g transform="translate(0 104)">
+        <rect width="188" height="40" rx="14" fill="#F3EFE3"/>
+        <circle cx="20" cy="20" r="10" fill="#F4C542"/>
+        <text x="20" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A2B">MX</text>
+        <text x="40" y="18" font-size="11" font-weight="600" fill="#1E3A2B">mxbuilds</text>
+        <text x="40" y="32" font-size="12" fill="#34493E">stealing this workflow</text>
+      </g>
+    </g>
+
+    <!-- Yellow smile accent -->
+    <g transform="translate(246 540)">
+      <circle cx="0" cy="0" r="40" fill="#F4C542"/>
+      <path d="M-18 -4c4 10 10 14 18 14s14-4 18-14" fill="none" stroke="#1E3A2B" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="-12" cy="-10" r="2.4" fill="#1E3A2B"/>
+      <circle cx="12" cy="-10" r="2.4" fill="#1E3A2B"/>
+    </g>
+  </g>
+</svg>
